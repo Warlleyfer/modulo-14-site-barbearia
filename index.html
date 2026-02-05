@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body class="bg-dark">
+
+    <header>
+        <nav class="navbar navbar-dark bg-dark ">
+          
+  <div class="container-fluid">
+      <img src="imagens/logo barbearia.png" alt="logo da barbearia pente e navalha" width="60" height="48" class="d-inline-block ">
+      <h1 class="display-4 fw-bold text-center text-white">Pente e navalha</h1>
+      
+    <button type="button" class="btn btn-outline-secondary" disabled>Agendar</button>
+  </div>
+</nav>
+    </header>
+<!--aqui fica o conteudo princiapal-->
+<main>
+<div class=>
+  <p class="text-center text-white bg-dark  fs-4 my-5">Bem-vindos à Pente e Navalha, onde tradição e modernidade se encontram. Estamos há anos oferecendo cortes e serviços de qualidade em um ambiente acolhedor e profissional. Nossa missão é proporcionar a melhor experiência de barbearia, com atenção aos mínimos detalhes. Venha renovar seu visual. </p>
+</div>
+
+
+<!--CARDS-->
+<div class="container my-5">
+  <div class="row g-4">
+
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card h-100">
+        <img src="imagens/corte-barbearia.jpg" class="card-img-top" alt="Corte masculino">
+        <div class="card-body">
+          <h5 class="card-title">Estilo e Qualidade</h5>
+          <p class="card-text">Pintura,hidratação,corte é barba</p>
+          <a href="#" class="btn btn-dark">Agendar</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card h-100">
+        <img src="imagens/corte-barbearia.jpg" class="card-img-top" alt="Barba">
+        <div class="card-body">
+          <h5 class="card-title">Barba Premium</h5>
+          <p class="card-text">Corte tradicional é hidratação</p>
+          <a href="#" class="btn btn-dark">Agendar</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card h-100">
+        <img src="imagens/corte-barbearia.jpg" class="card-img-top" alt="Navalha">
+        <div class="card-body">
+          <h5 class="card-title">Navalha Tradicional</h5>
+          <p class="card-text">Corte e barba ,tradição é qualidade.</p>
+          <a href="#" class="btn btn-dark">Agendar</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!--carroceis-->
+
+
+<div class="container my-5">
+  <h2 class="text-center text-white mb-4">
+    O que nossos clientes dizem
+  </h2>
+
+  <div id="carouselComentarios" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <!-- Comentário 1 -->
+      <div class="carousel-item active">
+        <div class="card bg-dark text-light mx-auto" style="max-width: 600px;">
+          <div class="card-body text-center">
+            <p class="card-text fst-italic">
+              “Atendimento excelente, corte impecável. Volto sempre!”
+            </p>
+            <h6 class="mt-3">— João Silva</h6>
+          </div>
+        </div>
+      </div>
+
+      <!-- Comentário 2 -->
+      <div class="carousel-item">
+        <div class="card bg-dark text-light mx-auto" style="max-width: 600px;">
+          <div class="card-body text-center">
+            <p class="card-text fst-italic">
+              “Ambiente confortável e profissionais muito qualificados.”
+            </p>
+            <h6 class="mt-3">— Marcos Pereira</h6>
+          </div>
+        </div>
+      </div>
+
+      <!-- Comentário 3 -->
+      <div class="carousel-item">
+        <div class="card bg-dark text-light mx-auto" style="max-width: 600px;">
+          <div class="card-body text-center">
+            <p class="card-text fst-italic">
+              “Melhor barbearia da cidade, recomendo demais!”
+            </p>
+            <h6 class="mt-3">— Rafael Costa</h6>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Controles -->
+    <button class="carousel-control-prev" type="button"
+      data-bs-target="#carouselComentarios" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button"
+      data-bs-target="#carouselComentarios" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+  </div>
+</div>
+
+<!--formularios-->
+<div class="container">
+  <div class="row  justify-content-center">
+    <div class="col-6 col-lg-4">
+
+     
+<form class="border border-primary-subtle rounded-3 p-4  text-center text-center bg-dark-subtle  text-dark" >
+
+   <h4 class="mb-3 fst-italic">Venha Agendar seu Horario</h2>
+
+  <div class="mb-3 ">
+    <label for="exampleInputEmail1" class="form-label ">Adicione o E-mail</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">adicione um E-mail para continuar</div>
+  </div>
+
+
+  <div class="mb-3 ">
+    <label for="exampleInputPassword1" class="form-label ">Senha</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+
+
+  
+  <div class="text-center">
+  <button type="submit" class="btn btn-primary w-50">Enviar</button>
+  </div>
+
+
+</form>
+
+    </div>
+  </div>
+</div>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
